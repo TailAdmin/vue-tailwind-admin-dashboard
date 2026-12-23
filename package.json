@@ -41,7 +41,7 @@
     "eslint": "^9.39.5",
     "eslint-plugin-vue": "^9.33.0",
     "jiti": "^2.7.0",
-    "npm-run-all2": "^7.0.2",
+    "npm-run-all2": "^9.1.0",
     "postcss": "^8.5.28",
     "prettier": "^3.9.6",
     "sass-embedded": "^1.104.0",
@@ -49,6 +49,11 @@
     "typescript": "~5.7.3",
     "vite": "^6.4.3",
     "vite-plugin-vue-devtools": "^7.7.10",
-    "vue-tsc": "^2.2.12"
+    "vue-tsc": "^3.4.4"
+  },
+  "overrides": {
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^7.2.1"
+    }
   }
 }
